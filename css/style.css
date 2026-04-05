@@ -1,0 +1,80 @@
+body {
+    background-color: rgb(87, 85, 85);
+    font-family: Verdana;
+}
+
+/* menu lateral */
+.menu {
+    width: 25%;
+    height: 100%;
+    background-color: rgb(249, 183, 217);
+    float: left;
+}
+
+/* conteúdo */
+.conteudo {
+    width: 75%;
+    float: left;
+}
+
+/* cabeçalho */
+.cabecalho {
+    background-color: darkgrey;
+    width: 100%;
+}
+
+/* nav pequeno embaixo do header (se quiser usar depois) */
+nav {
+    font-size: 12px;
+}
+
+/* 3 blocos de destaque */
+.destaques {
+    margin-top: 10px;
+}
+
+.destaques div {
+    display: inline-block;
+    width: 30%;
+    background-color: white;
+    border: 1px solid black;
+}
+
+/* lista de artigos */
+.artigos {
+    margin-top: 10px;
+}
+
+/* cada item */
+.item {
+    margin-bottom: 10px;
+    background-color: white;
+}
+
+/* imagem pequena + texto do lado */
+.item img {
+    width: 80px;
+}
+
+/* formulário */
+.formulario {
+    margin-top: 10px;
+    background-color: white;
+}
+
+.formulario input {
+    display: block;
+    margin: 5px;
+}
+
+/* botão (só pra cumprir position) */
+button {
+    position: relative;
+}
+
+/* rodapé */
+.rodape {
+    clear: both;
+    background-color: black;
+    color: white;
+}

@@ -8,15 +8,15 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
-- Breve descrição sobre seu projeto:
+- Nome: Larissa Fineli
+- Matricula: 923592
+- Proposta de projeto escolhida: Musculação e dieta para mulheres
+- Breve descrição sobre seu projeto: Site criado para auxiliar mulheres que entraram no mundo da musculação, ajudando com treinos e dietas.
 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+<< 
 
 
 ## Print da home-page criada
